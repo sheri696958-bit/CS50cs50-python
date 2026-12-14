@@ -1,2 +1,2 @@
-# CS50cs50-python
+# CS50 Python
 My Python learning journey with Harvard CS50
